@@ -1,36 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_la-clippers-vs-minnesota-timberwolves_LA_Clippers_vs_Minnesota_Timbe" group-title="Basketball", LA Clippers vs Minnesota Timberwolves (NBA)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_sassuolo-vs-venezia_Sassuolo_vs_Venezia" group-title="Soccer", Sassuolo vs Venezia (Serie A)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_los-angeles-lakers-vs-oklahoma-city-thunder_Los_Angeles_Lakers_vs_Oklahoma" group-title="Basketball", Los Angeles Lakers vs Oklahoma City Thunder (NBA)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_notts-county-vs-guiseley_Notts_County_vs_Guiseley" group-title="Soccer", Notts County vs Guiseley (FA Cup)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_nc-state-wolfpack-vs-tennessee-volunteers_NC_State_Wolfpack_vs_Tennessee" group-title="Basketball", NC State Wolfpack vs Tennessee Volunteers (NCAA Men's Basketball)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_cagliari-vs-fiorentina_Cagliari_vs_Fiorentina" group-title="Soccer", Cagliari vs Fiorentina (Serie A)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_vanderbilt-commodores-vs-california-golden-bears_Vanderbilt_Commodores_vs_Calif" group-title="Basketball", Vanderbilt Commodores vs California Golden Bears (NCAA Men's Basketball)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_málaga-vs-sevilla_Málaga_vs_Sevilla" group-title="Soccer", Málaga vs Sevilla (La Liga)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_sacramento-kings-vs-denver-nuggets_Sacramento_Kings_vs_Denver_Nug" group-title="Basketball", Sacramento Kings vs Denver Nuggets (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_ottawa-senators-vs-montreal-canadiens_Ottawa_Senators_vs_Montreal_Ca" group-title="Hockey", Ottawa Senators vs Montreal Canadiens (NHL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_edmonton-oilers-vs-chicago-blackhawks_Edmonton_Oilers_vs_Chicago_Bla" group-title="Hockey", Edmonton Oilers vs Chicago Blackhawks (NHL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_winnipeg-jets-vs-anaheim-ducks_Winnipeg_Jets_vs_Anaheim_Ducks" group-title="Hockey", Winnipeg Jets vs Anaheim Ducks (NHL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_buffalo-sabres-vs-seattle-kraken_Buffalo_Sabres_vs_Seattle_Krak" group-title="Hockey", Buffalo Sabres vs Seattle Kraken (NHL)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_colorado-avalanche-vs-new-york-islanders_Colorado_Avalanche_vs_New_York" group-title="Hockey", Colorado Avalanche vs New York Islanders (NHL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_houston-texans-vs-pittsburgh-steelers_Houston_Texans_vs_Pittsburgh_S" group-title="Football", Houston Texans vs Pittsburgh Steelers (NFL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" group-title="Racing", Sky Sports F1 (F1)
