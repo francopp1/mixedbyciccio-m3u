@@ -1,36 +1,57 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_miami-heat-vs-indiana-pacers_Miami_Heat_vs_Indiana_Pacers" group-title="Basketball", Miami Heat vs Indiana Pacers (NBA)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_feyenoord-rotterdam-vs-viking-fk_Feyenoord_Rotterdam_vs_Viking_" group-title="Soccer", Feyenoord Rotterdam vs Viking FK (Champions League)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_indiana-hoosiers-vs-iowa-hawkeyes_Indiana_Hoosiers_vs_Iowa_Hawke" group-title="Basketball", Indiana Hoosiers vs Iowa Hawkeyes (NCAA Men's Basketball)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_sabah-fk-vs-villarreal_Sabah_FK_vs_Villarreal" group-title="Soccer", Sabah FK vs Villarreal (Champions League)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_charlotte-hornets-vs-toronto-raptors_Charlotte_Hornets_vs_Toronto_R" group-title="Basketball", Charlotte Hornets vs Toronto Raptors (NBA)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_norwich-city-vs-blackburn-rovers_Norwich_City_vs_Blackburn_Rove" group-title="Soccer", Norwich City vs Blackburn Rovers (EFL Championship)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_brooklyn-nets-vs-chicago-bulls_Brooklyn_Nets_vs_Chicago_Bulls" group-title="Basketball", Brooklyn Nets vs Chicago Bulls (NBA)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_sheffield-united-vs-millwall_Sheffield_United_vs_Millwall" group-title="Soccer", Sheffield United vs Millwall (EFL Championship)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_golden-state-warriors-vs-new-orleans-pelicans_Golden_State_Warriors_vs_New_O" group-title="Basketball", Golden State Warriors vs New Orleans Pelicans (NBA)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_wolverhampton-wanderers-vs-queens-park-rangers_Wolverhampton_Wanderers_vs_Que" group-title="Soccer", Wolverhampton Wanderers vs Queens Park Rangers (EFL Championship)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_william-mary-tribe-vs-ole-miss-rebels_William__Mary_Tribe_vs_Ole_Mis" group-title="Basketball", William & Mary Tribe vs Ole Miss Rebels (NCAA Men's Basketball)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_bolton-wanderers-vs-swansea-city_Bolton_Wanderers_vs_Swansea_Ci" group-title="Soccer", Bolton Wanderers vs Swansea City (EFL Championship)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_columbus-blue-jackets-vs-tampa-bay-lightning_Columbus_Blue_Jackets_vs_Tampa" group-title="Hockey", Columbus Blue Jackets vs Tampa Bay Lightning (NHL)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_cardiff-city-vs-west-bromwich-albion_Cardiff_City_vs_West_Bromwich_" group-title="Soccer", Cardiff City vs West Bromwich Albion (EFL Championship)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_new-jersey-devils-vs-new-york-rangers_New_Jersey_Devils_vs_New_York_" group-title="Hockey", New Jersey Devils vs New York Rangers (NHL)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_charlton-athletic-vs-wrexham_Charlton_Athletic_vs_Wrexham" group-title="Soccer", Charlton Athletic vs Wrexham (EFL Championship)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_washington-capitals-vs-vancouver-canucks_Washington_Capitals_vs_Vancouv" group-title="Hockey", Washington Capitals vs Vancouver Canucks (NHL)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_galatasaray-vs-aek-athens_Galatasaray_vs_AEK_Athens" group-title="Soccer", Galatasaray vs AEK Athens (Champions League)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_sporting-cp-vs-as-roma_Sporting_CP_vs_AS_Roma" group-title="Soccer", Sporting CP vs AS Roma (Champions League)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_paris-saint-germain-vs-aston-villa_Paris_Saint-Germain_vs_Aston_V" group-title="Soccer", Paris Saint-Germain vs Aston Villa (Champions League)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_manchester-city-vs-barcelona_Manchester_City_vs_Barcelona" group-title="Soccer", Manchester City vs Barcelona (Champions League)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_slavia-prague-vs-bayern-munich_Slavia_Prague_vs_Bayern_Munich" group-title="Soccer", Slavia Prague vs Bayern Munich (Champions League)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_rb-leipzig-vs-manchester-united_RB_Leipzig_vs_Manchester_Unite" group-title="Soccer", RB Leipzig vs Manchester United (Champions League)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_club-brugge-vs-napoli_Club_Brugge_vs_Napoli" group-title="Soccer", Club Brugge vs Napoli (Champions League)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_watford-vs-birmingham-city_Watford_vs_Birmingham_City" group-title="Soccer", Watford vs Birmingham City (EFL Championship)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_middlesbrough-vs-west-ham-united_Middlesbrough_vs_West_Ham_Unit" group-title="Soccer", Middlesbrough vs West Ham United (EFL Championship)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dallas-cowboys-vs-seattle-seahawks_Dallas_Cowboys_vs_Seattle_Seah" group-title="Football", Dallas Cowboys vs Seattle Seahawks (NFL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" group-title="Racing", Sky Sports F1 (F1)
