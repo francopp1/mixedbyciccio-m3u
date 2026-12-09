@@ -1,12 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_como-vs-real-betis_Como_vs_Real_Betis" group-title="Soccer", Como vs Real Betis (Champions League)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_west-virginia-mountaineers-vs-pittsburgh-panthers_West_Virginia_Mountaineers_vs_" group-title="Basketball", West Virginia Mountaineers vs Pittsburgh Panthers (NCAA Men's Basketball)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_shakhtar-donetsk-vs-slovan-bratislava_Shakhtar_Donetsk_vs_Slovan_Bra" group-title="Soccer", Shakhtar Donetsk vs Slovan Bratislava (Champions League)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_michigan-state-spartans-vs-maryland-terrapins_Michigan_State_Spartans_vs_Mar" group-title="Basketball", Michigan State Spartans vs Maryland Terrapins (NCAA Men's Basketball)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_athletic-club-vs-rayo-vallecano_Athletic_Club_vs_Rayo_Vallecan" group-title="Soccer", Athletic Club vs Rayo Vallecano (La Liga)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_utah-state-aggies-vs-byu-cougars_Utah_State_Aggies_vs_BYU_Couga" group-title="Basketball", Utah State Aggies vs BYU Cougars (NCAA Men's Basketball)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_detroit-red-wings-vs-new-jersey-devils_Detroit_Red_Wings_vs_New_Jerse" group-title="Hockey", Detroit Red Wings vs New Jersey Devils (NHL)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_toronto-maple-leafs-vs-dallas-stars_Toronto_Maple_Leafs_vs_Dallas_" group-title="Hockey", Toronto Maple Leafs vs Dallas Stars (NHL)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_san-jose-sharks-vs-los-angeles-kings_San_Jose_Sharks_vs_Los_Angeles" group-title="Hockey", San Jose Sharks vs Los Angeles Kings (NHL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
