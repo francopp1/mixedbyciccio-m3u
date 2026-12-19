@@ -1,24 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_como-vs-ac-milan_Como_vs_AC_Milan" group-title="Soccer", Como vs AC Milan (Serie A)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_tottenham-hotspur-vs-liverpool_Tottenham_Hotspur_vs_Liverpool" group-title="Soccer", Tottenham Hotspur vs Liverpool (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_villarreal-vs-osasuna_Villarreal_vs_Osasuna" group-title="Soccer", Villarreal vs Osasuna (La Liga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_borussia-dortmund-vs-rb-leipzig_Borussia_Dortmund_vs_RB_Leipzi" group-title="Soccer", Borussia Dortmund vs RB Leipzig (Bundesliga)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_juventus-vs-as-roma_Juventus_vs_AS_Roma" group-title="Soccer", Juventus vs AS Roma (Serie A)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_real-sociedad-vs-barcelona_Real_Sociedad_vs_Barcelona" group-title="Soccer", Real Sociedad vs Barcelona (La Liga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_kansas-jayhawks-vs-ohio-state-buckeyes_Kansas_Jayhawks_vs_Ohio_State_" group-title="Basketball", Kansas Jayhawks vs Ohio State Buckeyes (NCAA Men's Basketball)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_west-virginia-mountaineers-vs-wake-forest-demon-deacons_West_Virginia_Mountaineers_vs_" group-title="Basketball", West Virginia Mountaineers vs Wake Forest Demon Deacons (NCAA Men's Basketball)
@@ -60,12 +45,6 @@
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_byu-cougars-vs-san-diego-state-aztecs_BYU_Cougars_vs_San_Diego_State" group-title="Basketball", BYU Cougars vs San Diego State Aztecs (NCAA Men's Basketball)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_boston-bruins-vs-new-jersey-devils_Boston_Bruins_vs_New_Jersey_De" group-title="Hockey", Boston Bruins vs New Jersey Devils (NHL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_calgary-flames-vs-florida-panthers_Calgary_Flames_vs_Florida_Pant" group-title="Hockey", Calgary Flames vs Florida Panthers (NHL)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_utah-mammoth-vs-edmonton-oilers_Utah_Mammoth_vs_Edmonton_Oiler" group-title="Hockey", Utah Mammoth vs Edmonton Oilers (NHL)
 
 
@@ -88,9 +67,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_iowa-hawkeyes-vs-tennessee-volunteers_Iowa_Hawkeyes_vs_Tennessee_Vol" group-title="Football", Iowa Hawkeyes vs Tennessee Volunteers (NCAAF)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_boise-state-broncos-vs-texas-longhorns_Boise_State_Broncos_vs_Texas_L" group-title="Football", Boise State Broncos vs Texas Longhorns (NCAAF)
