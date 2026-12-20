@@ -1,38 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_málaga-vs-rayo-vallecano_Málaga_vs_Rayo_Vallecano" group-title="Soccer", Málaga vs Rayo Vallecano (La Liga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_ipswich-town-vs-brighton-hove-albion_Ipswich_Town_vs_Brighton__Hove" group-title="Soccer", Ipswich Town vs Brighton & Hove Albion (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_everton-vs-nottingham-forest_Everton_vs_Nottingham_Forest" group-title="Soccer", Everton vs Nottingham Forest (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_crystal-palace-vs-sunderland_Crystal_Palace_vs_Sunderland" group-title="Soccer", Crystal Palace vs Sunderland (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_cagliari-vs-torino_Cagliari_vs_Torino" group-title="Soccer", Cagliari vs Torino (Serie A)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_monza-vs-venezia_Monza_vs_Venezia" group-title="Soccer", Monza vs Venezia (Serie A)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_vfb-stuttgart-vs-sc-freiburg_VfB_Stuttgart_vs_SC_Freiburg" group-title="Soccer", VfB Stuttgart vs SC Freiburg (Bundesliga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_atlético-madrid-vs-celta-vigo_Atlético_Madrid_vs_Celta_Vigo" group-title="Soccer", Atlético Madrid vs Celta Vigo (La Liga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_manchester-united-vs-arsenal_Manchester_United_vs_Arsenal" group-title="Soccer", Manchester United vs Arsenal (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_tsg-hoffenheim-vs-1-fc-union-berlin_TSG_Hoffenheim_vs_1_FC_Union_B" group-title="Soccer", TSG Hoffenheim vs 1. FC Union Berlin (Bundesliga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_udinese-vs-genoa_Udinese_vs_Genoa" group-title="Soccer", Udinese vs Genoa (Serie A)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_elche-vs-alavés_Elche_vs_Alavés" group-title="Soccer", Elche vs Alavés (La Liga)
 
 
@@ -90,6 +57,9 @@
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_golden-state-warriors-vs-milwaukee-bucks_Golden_State_Warriors_vs_Milwa" group-title="Basketball", Golden State Warriors vs Milwaukee Bucks (NBA)
 
 
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_indiana-pacers-vs-la-clippers_Indiana_Pacers_vs_LA_Clippers" group-title="Basketball", Indiana Pacers vs LA Clippers (NBA)
+
+
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_philadelphia-flyers-vs-boston-bruins_Philadelphia_Flyers_vs_Boston_" group-title="Hockey", Philadelphia Flyers vs Boston Bruins (NHL)
 
 
@@ -112,9 +82,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_seattle-kraken-vs-colorado-avalanche_Seattle_Kraken_vs_Colorado_Ava" group-title="Hockey", Seattle Kraken vs Colorado Avalanche (NHL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_ottawa-senators-vs-chicago-blackhawks_Ottawa_Senators_vs_Chicago_Bla" group-title="Hockey", Ottawa Senators vs Chicago Blackhawks (NHL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
