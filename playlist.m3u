@@ -1,23 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_elche-vs-alavés_Elche_vs_Alavés" group-title="Soccer", Elche vs Alavés (La Liga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_levante-vs-getafe_Levante_vs_Getafe" group-title="Soccer", Levante vs Getafe (La Liga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_borussia-mönchengladbach-vs-schalke-04_Borussia_Mönchengladbach_vs_Sc" group-title="Soccer", Borussia Mönchengladbach vs Schalke 04 (Bundesliga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_napoli-vs-atalanta_Napoli_vs_Atalanta" group-title="Soccer", Napoli vs Atalanta (Serie A)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_real-madrid-vs-deportivo_Real_Madrid_vs_Deportivo" group-title="Soccer", Real Madrid vs Deportivo (La Liga)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_houston-cougars-vs-florida-state-seminoles_Houston_Cougars_vs_Florida_Sta" group-title="Basketball", Houston Cougars vs Florida State Seminoles (NCAA Men's Basketball)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_washington-wizards-vs-brooklyn-nets_Washington_Wizards_vs_Brooklyn" group-title="Basketball", Washington Wizards vs Brooklyn Nets (NBA)
 
 
@@ -60,9 +42,6 @@
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_indiana-pacers-vs-la-clippers_Indiana_Pacers_vs_LA_Clippers" group-title="Basketball", Indiana Pacers vs LA Clippers (NBA)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_philadelphia-flyers-vs-boston-bruins_Philadelphia_Flyers_vs_Boston_" group-title="Hockey", Philadelphia Flyers vs Boston Bruins (NHL)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_tampa-bay-lightning-vs-detroit-red-wings_Tampa_Bay_Lightning_vs_Detroit" group-title="Hockey", Tampa Bay Lightning vs Detroit Red Wings (NHL)
 
 
@@ -85,30 +64,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_miami-dolphins-vs-green-bay-packers_Miami_Dolphins_vs_Green_Bay_Pa" group-title="Football", Miami Dolphins vs Green Bay Packers (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_indianapolis-colts-vs-tennessee-titans_Indianapolis_Colts_vs_Tennesse" group-title="Football", Indianapolis Colts vs Tennessee Titans (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_cleveland-browns-vs-new-york-giants_Cleveland_Browns_vs_New_York_G" group-title="Football", Cleveland Browns vs New York Giants (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_baltimore-ravens-vs-pittsburgh-steelers_Baltimore_Ravens_vs_Pittsburgh" group-title="Football", Baltimore Ravens vs Pittsburgh Steelers (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_new-orleans-saints-vs-tampa-bay-buccaneers_New_Orleans_Saints_vs_Tampa_Ba" group-title="Football", New Orleans Saints vs Tampa Bay Buccaneers (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_atlanta-falcons-vs-washington-commanders_Atlanta_Falcons_vs_Washington_" group-title="Football", Atlanta Falcons vs Washington Commanders (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_cincinnati-bengals-vs-carolina-panthers_Cincinnati_Bengals_vs_Carolina" group-title="Football", Cincinnati Bengals vs Carolina Panthers (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_jacksonville-jaguars-vs-houston-texans_Jacksonville_Jaguars_vs_Housto" group-title="Football", Jacksonville Jaguars vs Houston Texans (NFL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_new-york-jets-vs-arizona-cardinals_New_York_Jets_vs_Arizona_Cardi" group-title="Football", New York Jets vs Arizona Cardinals (NFL)
