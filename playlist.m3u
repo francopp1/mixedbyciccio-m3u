@@ -1,23 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_washington-wizards-vs-brooklyn-nets_Washington_Wizards_vs_Brooklyn" group-title="Basketball", Washington Wizards vs Brooklyn Nets (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_uconn-huskies-vs-virginia-cavaliers_UConn_Huskies_vs_Virginia_Cava" group-title="Basketball", UConn Huskies vs Virginia Cavaliers (NCAA Men's Basketball)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_houston-rockets-vs-toronto-raptors_Houston_Rockets_vs_Toronto_Rap" group-title="Basketball", Houston Rockets vs Toronto Raptors (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_phoenix-suns-vs-memphis-grizzlies_Phoenix_Suns_vs_Memphis_Grizzl" group-title="Basketball", Phoenix Suns vs Memphis Grizzlies (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_fairleigh-dickinson-knights-vs-nebraska-cornhuskers_Fairleigh_Dickinson_Knights_vs" group-title="Basketball", Fairleigh Dickinson Knights vs Nebraska Cornhuskers (NCAA Men's Basketball)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_marist-red-foxes-vs-tennessee-volunteers_Marist_Red_Foxes_vs_Tennessee_" group-title="Basketball", Marist Red Foxes vs Tennessee Volunteers (NCAA Men's Basketball)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_utah-jazz-vs-cleveland-cavaliers_Utah_Jazz_vs_Cleveland_Cavalie" group-title="Basketball", Utah Jazz vs Cleveland Cavaliers (NBA)
 
 
@@ -42,12 +24,6 @@
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_indiana-pacers-vs-la-clippers_Indiana_Pacers_vs_LA_Clippers" group-title="Basketball", Indiana Pacers vs LA Clippers (NBA)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_tampa-bay-lightning-vs-detroit-red-wings_Tampa_Bay_Lightning_vs_Detroit" group-title="Hockey", Tampa Bay Lightning vs Detroit Red Wings (NHL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_dallas-stars-vs-winnipeg-jets_Dallas_Stars_vs_Winnipeg_Jets" group-title="Hockey", Dallas Stars vs Winnipeg Jets (NHL)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_los-angeles-kings-vs-buffalo-sabres_Los_Angeles_Kings_vs_Buffalo_S" group-title="Hockey", Los Angeles Kings vs Buffalo Sabres (NHL)
 
 
@@ -64,15 +40,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_new-york-jets-vs-arizona-cardinals_New_York_Jets_vs_Arizona_Cardi" group-title="Football", New York Jets vs Arizona Cardinals (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_denver-broncos-vs-las-vegas-raiders_Denver_Broncos_vs_Las_Vegas_Ra" group-title="Football", Denver Broncos vs Las Vegas Raiders (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dallas-cowboys-vs-los-angeles-rams_Dallas_Cowboys_vs_Los_Angeles_" group-title="Football", Dallas Cowboys vs Los Angeles Rams (NFL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_detroit-lions-vs-minnesota-vikings_Detroit_Lions_vs_Minnesota_Vik" group-title="Football", Detroit Lions vs Minnesota Vikings (NFL)
