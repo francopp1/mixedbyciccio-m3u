@@ -1,12 +1,15 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_san-antonio-spurs-vs-new-york-knicks_San_Antonio_Spurs_vs_New_York_" group-title="Basketball", San Antonio Spurs vs New York Knicks (NBA)
+
+
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_miami-heat-vs-boston-celtics_Miami_Heat_vs_Boston_Celtics" group-title="Basketball", Miami Heat vs Boston Celtics (NBA)
+
+
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_san-diego-state-aztecs-vs-unlv-rebels_San_Diego_State_Aztecs_vs_UNLV" group-title="Football", San Diego State Aztecs vs UNLV Rebels (NCAAF)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_houston-texans-vs-philadelphia-eagles_Houston_Texans_vs_Philadelphia" group-title="Football", Houston Texans vs Philadelphia Eagles (NFL)
+#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_green-bay-packers-vs-chicago-bears_Green_Bay_Packers_vs_Chicago_B" group-title="Football", Green Bay Packers vs Chicago Bears (NFL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" group-title="Racing", Sky Sports F1 (F1)
