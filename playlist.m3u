@@ -1,14 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_liverpool-vs-hull-city_Liverpool_vs_Hull_City" group-title="Soccer", Liverpool vs Hull City (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_manchester-city-vs-newcastle-united_Manchester_City_vs_Newcastle_U" group-title="Soccer", Manchester City vs Newcastle United (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_portland-trail-blazers-vs-washington-wizards_Portland_Trail_Blazers_vs_Wash" group-title="Basketball", Portland Trail Blazers vs Washington Wizards (NBA)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_charlotte-hornets-vs-atlanta-hawks_Charlotte_Hornets_vs_Atlanta_H" group-title="Basketball", Charlotte Hornets vs Atlanta Hawks (NBA)
 
 
@@ -64,9 +55,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_virginia-cavaliers-vs-northwestern-wildcats_Virginia_Cavaliers_vs_Northwes" group-title="Football", Virginia Cavaliers vs Northwestern Wildcats (NCAAF)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_james-madison-dukes-vs-pittsburgh-panthers_James_Madison_Dukes_vs_Pittsbu" group-title="Football", James Madison Dukes vs Pittsburgh Panthers (NCAAF)
