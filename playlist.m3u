@@ -1,23 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/soccer_arsenal-vs-crystal-palace_Arsenal_vs_Crystal_Palace" group-title="Soccer", Arsenal vs Crystal Palace (Premier League)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_cleary-university-cougars-vs-duquesne-dukes_Cleary_University_Cougars_vs_D" group-title="Basketball", Cleary University Cougars vs Duquesne Dukes (NCAA Men's Basketball)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_missouri-baptist-spartans-vs-saint-louis-billikens_Missouri_Baptist_Spartans_vs_S" group-title="Basketball", Missouri Baptist Spartans vs Saint Louis Billikens (NCAA Men's Basketball)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_oklahoma-city-thunder-vs-houston-rockets_Oklahoma_City_Thunder_vs_Houst" group-title="Basketball", Oklahoma City Thunder vs Houston Rockets (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_our-lady-of-the-lake-saints-vs-sam-houston-bearkats_Our_Lady_of_the_Lake_Saints_vs" group-title="Basketball", Our Lady of the Lake Saints vs Sam Houston Bearkats (NCAA Men's Basketball)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_mcdaniel-green-terror-vs-george-mason-patriots_McDaniel_Green_Terror_vs_Georg" group-title="Basketball", McDaniel Green Terror vs George Mason Patriots (NCAA Men's Basketball)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_washington-wizards-vs-cleveland-cavaliers_Washington_Wizards_vs_Clevelan" group-title="Basketball", Washington Wizards vs Cleveland Cavaliers (NBA)
 
 
@@ -51,9 +33,6 @@
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_memphis-grizzlies-vs-los-angeles-lakers_Memphis_Grizzlies_vs_Los_Angel" group-title="Basketball", Memphis Grizzlies vs Los Angeles Lakers (NBA)
 
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_philadelphia-flyers-vs-chicago-blackhawks_Philadelphia_Flyers_vs_Chicago" group-title="Hockey", Philadelphia Flyers vs Chicago Blackhawks (NHL)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_new-york-rangers-vs-st-louis-blues_New_York_Rangers_vs_St_Louis_B" group-title="Hockey", New York Rangers vs St. Louis Blues (NHL)
 
 
@@ -73,24 +52,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_tampa-bay-buccaneers-vs-atlanta-falcons_Tampa_Bay_Buccaneers_vs_Atlant" group-title="Football", Tampa Bay Buccaneers vs Atlanta Falcons (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_los-angeles-chargers-vs-miami-dolphins_Los_Angeles_Chargers_vs_Miami_" group-title="Football", Los Angeles Chargers vs Miami Dolphins (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_arizona-cardinals-vs-new-orleans-saints_Arizona_Cardinals_vs_New_Orlea" group-title="Football", Arizona Cardinals vs New Orleans Saints (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_new-england-patriots-vs-new-york-jets_New_England_Patriots_vs_New_Yo" group-title="Football", New England Patriots vs New York Jets (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_carolina-panthers-vs-pittsburgh-steelers_Carolina_Panthers_vs_Pittsburg" group-title="Football", Carolina Panthers vs Pittsburgh Steelers (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_cleveland-browns-vs-baltimore-ravens_Cleveland_Browns_vs_Baltimore_" group-title="Football", Cleveland Browns vs Baltimore Ravens (NFL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_tennessee-titans-vs-las-vegas-raiders_Tennessee_Titans_vs_Las_Vegas_" group-title="Football", Tennessee Titans vs Las Vegas Raiders (NFL)
