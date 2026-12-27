@@ -1,14 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_charlotte-hornets-vs-atlanta-hawks_Charlotte_Hornets_vs_Atlanta_H" group-title="Basketball", Charlotte Hornets vs Atlanta Hawks (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_indiana-pacers-vs-utah-jazz_Indiana_Pacers_vs_Utah_Jazz" group-title="Basketball", Indiana Pacers vs Utah Jazz (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_new-orleans-pelicans-vs-brooklyn-nets_New_Orleans_Pelicans_vs_Brookl" group-title="Basketball", New Orleans Pelicans vs Brooklyn Nets (NBA)
-
-
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_toronto-raptors-vs-orlando-magic_Toronto_Raptors_vs_Orlando_Mag" group-title="Basketball", Toronto Raptors vs Orlando Magic (NBA)
 
 
@@ -19,9 +10,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/basketball_memphis-grizzlies-vs-la-clippers_Memphis_Grizzlies_vs_LA_Clippe" group-title="Basketball", Memphis Grizzlies vs LA Clippers (NBA)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_tampa-bay-lightning-vs-florida-panthers_Tampa_Bay_Lightning_vs_Florida" group-title="Hockey", Tampa Bay Lightning vs Florida Panthers (NHL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/hockey_new-york-islanders-vs-boston-bruins_New_York_Islanders_vs_Boston_B" group-title="Hockey", New York Islanders vs Boston Bruins (NHL)
@@ -55,15 +43,6 @@
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" group-title="Football", RedZone (NFL)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_james-madison-dukes-vs-pittsburgh-panthers_James_Madison_Dukes_vs_Pittsbu" group-title="Football", James Madison Dukes vs Pittsburgh Panthers (NCAAF)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_illinois-fighting-illini-vs-north-carolina-tar-heels_Illinois_Fighting_Illini_vs_No" group-title="Football", Illinois Fighting Illini vs North Carolina Tar Heels (NCAAF)
-
-
-#EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_cincinnati-bengals-vs-indianapolis-colts_Cincinnati_Bengals_vs_Indianap" group-title="Football", Cincinnati Bengals vs Indianapolis Colts (NFL)
 
 
 #EXTINF:-1 tvg-logo="https://streamfree.top/thumbnails/football_marshall-thundering-herd-vs-central-michigan-chippewas_Marshall_Thundering_Herd_vs_Ce" group-title="Football", Marshall Thundering Herd vs Central Michigan Chippewas (NCAAF)
